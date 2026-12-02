@@ -1,58 +1,58 @@
-# Explorateur Log Audio/Vidéo (Terminal)
+# Audio/Video Log Explorer (Terminal)
 
-Ce script Bash permet de naviguer dans les dossiers à l’aide du clavier (flèches + entrée) pour sélectionner un fichier `.log`, puis de lancer un compteur **audio/vidéo** en temps réel avec `watch`.
-
----
-
-## 🎯 Objectif
-
-- Naviguer dans les répertoires avec une interface simple en ligne de commande
-- Sélectionner un fichier `.log`
-- Afficher en direct :
-  - Le nombre de fichiers **vidéo** détectés (`.mp4`, `.mkv`, `.avi`, `.mov`)
-  - Le nombre de fichiers **audio** détectés (`.mp3`, `.flac`, `.wav`, `.ogg`)
-  - Le total séparé pour audio et vidéo
+This Bash script allows navigating in the folders with the keyboard (arrows + enter) to select a `.log` file, then launching a real-time **audio/video** counter with `watch`.
 
 ---
 
-## 🛠️ Prérequis
+## 🎯 Objective
+
+- Navigate in the directories with a simple command-line interface
+- Select a `.log` file
+- Display live:
+  - The number of **video** files detected (`.mp4`, `.mkv`, `.avi`, `.mov`)
+  - The number of **audio** files detected (`.mp3`, `.flac`, `.wav`, `.ogg`)
+  - The separate total for audio and video
+
+---
+
+## 🛠️ Prerequisites
 
 - `bash`
-- [`fzf`](https://github.com/junegunn/fzf) (sélecteur interactif)
-  - Installation :
+- [`fzf`](https://github.com/junegunn/fzf) (interactive selector)
+  - Installation:
     ```bash
     sudo apt install fzf
     ```
 
 ---
 
-## 🚀 Utilisation
+## 🚀 Usage
 
-1. Rends le script exécutable :
+1. Make the script executable:
     ```bash
     chmod +x explorateur_log_fzf.sh
     ```
 
-2. Lance le script :
+2. Run the script:
     ```bash
     ./explorateur_log_fzf.sh
     ```
 
 ---
 
-## ⌨️ Raccourcis clavier dans l'explorateur
+## ⌨️ Keyboard shortcuts in the explorer
 
-| Action                   | Touche                     |
+| Action | Key |
 |--------------------------|-----------------------------|
-| Monter / Descendre      | ↑ / ↓ (flèches)             |
-| Entrer dans un dossier  | **Entrée** sur un dossier   |
-| Revenir en arrière      | **Sélectionner `../` + Entrée** |
-| Valider un fichier      | **Entrée** sur un `.log`    |
-| Quitter                 | **Échap** ou **Ctrl+C**     |
+| Up / Down | ↑ / ↓ (arrows) |
+| Enter a folder | **Enter** on a folder |
+| Go back | **Select `../` + Enter** |
+| Validate a file | **Enter** on a `.log` |
+| Quit | **Esc** or **Ctrl+C** |
 
 ---
 
-## 🧪 Exemple de sortie
+## 🧪 Example of output
 
 ```bash
 --- Compteur audio/vidéo pour : /var/log/transfert_anime-music-serie.log ---
